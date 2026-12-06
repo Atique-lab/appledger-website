@@ -1,0 +1,6 @@
+tests/
+server.mjs
+*.log
+.git/
+.DS_Store
+Thumbs.db

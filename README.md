@@ -1,36 +1,26 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# appledger.in - A. Rahman (Md Atiqur Rahman)
 
-## Getting Started
+Solo freelance portfolio built with zero runtime dependencies, self-hosted typography (`Instrument Serif`, `Manrope`), HTTP `206` range-streamed motion reels, and Vercel serverless API routes (`/api/health`, `/api/contact`).
 
-First, run the development server:
+## Local Preview
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm start
+# Serves at http://127.0.0.1:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Vercel Deployment & Contact Form Delivery
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+`vercel.json` configures static output (`public/`) with Node.js serverless API routes (`api/*.js`), strict security headers (CSP, HSTS, `X-Frame-Options`, `X-Content-Type-Options`, `Permissions-Policy`, COOP/CORP), and immutable asset caching.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Set these optional environment variables in Vercel Project Settings to deliver contact inquiries straight to your inbox:
 
-## Learn More
+| Variable | Purpose | Default |
+|---|---|---|
+| `RESEND_API_KEY` | Resend API key for owner alert + client auto-reply | _(disabled locally)_ |
+| `RESEND_FROM_EMAIL` | Verified sender address in Resend | `A. Rahman <support@appledger.in>` |
+| `CONTACT_TO_EMAIL` | Primary recipient for project briefs | `shaikhatique693@gmail.com` |
+| `SITE_SUPPORT_EMAIL` | Optional secondary recipient address | _(none)_ |
+| `INQUIRY_WEBHOOK_URL` | Optional HTTPS webhook fallback when Resend is unset | _(none)_ |
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+When email env vars are unset, `/api/contact` still validates, rate-limits, and returns an inquiry reference ID, while the UI offers one-click prefilled WhatsApp (`+91 87997 83853`) and email (`mailto:`) links so no brief is lost.

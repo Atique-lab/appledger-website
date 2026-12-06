@@ -1,0 +1,98 @@
+/* ==========================================================================
+   Oxblood Noir Design Token System (appledger.in)
+   Strict 3-Token + Smoked Glass Palette with Self-Hosted Typography
+   ========================================================================== */
+
+@font-face {
+  font-family: 'Instrument Serif';
+  src: url('/fonts/instrument-serif-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  src: url('/fonts/manrope-variable.ttf') format('truetype');
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Tier 1: Primitive Colors */
+  --void-950: #050404;
+  --void-900: #0B0909;
+  --void-850: #120E0F;
+  --void-800: #1A1415;
+
+  --oxblood-900: #3D080B;
+  --oxblood-700: #6E0E13;
+  --oxblood-600: #8E1318;
+  --oxblood-500: #B91C22;
+  --oxblood-400: #D9383E;
+
+  --linen-100: #F4EFEA;
+  --linen-200: #DCD4CC;
+  --linen-300: #B3AAA2;
+  --linen-400: #8B827B;
+  --linen-500: #68605A;
+
+  --line-faint: rgba(244, 239, 234, 0.09);
+  --line-subtle: rgba(244, 239, 234, 0.14);
+  --line-strong: rgba(244, 239, 234, 0.28);
+  --line-oxblood: rgba(185, 28, 34, 0.42);
+
+  --glass-bg: rgba(18, 12, 13, 0.66);
+  --glass-bg-hover: rgba(28, 18, 20, 0.78);
+  --glass-bezel: rgba(22, 14, 15, 0.58);
+  --glass-blur: 18px;
+
+  --oxblood-wash: rgba(142, 19, 24, 0.17);
+  --oxblood-glow: rgba(142, 19, 24, 0.44);
+
+  --ok-tint: rgba(134, 239, 172, 0.14);
+  --ok-text: #BBF7D0;
+  --err-tint: rgba(217, 56, 62, 0.18);
+  --err-text: #FCA5A5;
+
+  /* Typography */
+  --font-display: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'Consolas', 'SFMono-Regular', ui-monospace, monospace;
+
+  /* Scale */
+  --text-2xs: 0.6875rem;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: clamp(1.75rem, 3.2vw, 2.75rem);
+  --text-index: clamp(2.1rem, 5.4vw, 4.75rem);
+  --text-close: clamp(2.35rem, 4.8vw, 4.25rem);
+
+  /* Layout & Rhythm */
+  --gutter: clamp(1.125rem, 3.3vw, 3rem);
+  --content-max: 1440px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-pill: 9999px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-press: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 140ms;
+  --dur-base: 320ms;
+  --dur-slow: 640ms;
+
+  /* Tier 2: Semantic */
+  --bg: var(--void-950);
+  --surface: var(--void-900);
+  --ink: var(--linen-100);
+  --ink-secondary: var(--linen-300);
+  --ink-muted: var(--linen-400);
+  --accent: var(--oxblood-600);
+  --accent-bright: var(--oxblood-500);
+}
